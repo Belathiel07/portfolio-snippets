@@ -1,0 +1,21 @@
+{
+  "sfx": {
+    "click": "assets/audio/sfx/click1.wav",
+    "hover": "assets/audio/sfx/click1.wav",
+    "player_hit": "assets/audio/sfx/player_hit.wav",
+    "enemy_hit": "assets/audio/sfx/enemy_hit.mp3",
+    "mace": "assets/audio/sfx/mace.wav",
+    "trident": "assets/audio/sfx/trident.wav",
+    "chakram": "assets/audio/sfx/chakram.wav",
+    "downpour": "assets/audio/sfx/downpour.wav",
+    "water_splash": "assets/audio/sfx/water_splash.wav"
+  },
+  "music": {
+    "menu_loop": "assets/audio/music/menu_loop.wav",
+    "game_over_music": "assets/audio/music/defeat.wav",
+    "victory_music": "assets/audio/music/victory.wav",
+    "slime_field_theme": "assets/audio/music/slime_field.wav",
+    "desecrated_forest_theme": "assets/audio/music/desecrated_forest.mp3",
+    "orc_caves_theme": "assets/audio/music/orc_caves.wav"
+  }
+}

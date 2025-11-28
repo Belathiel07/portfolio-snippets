@@ -1,0 +1,128 @@
+{
+  "character": {
+    "king": {
+      "name": "King",
+      "icon": "character_assets/king/idle.png",
+      "tooltip": "HP: 100\nSpeed: 200\nStarting Weapon: Trident",
+      "hp": [100],
+      "speed": 200,
+      "sprite_size": [32, 32],
+      "starting_weapon": "trident",
+      "animation_speed": 0.15,
+      "animations": {
+        "idle": [
+          "character_assets/king/idle.png"
+        ],
+        "up": [
+          "character_assets/king/up_0.png",
+          "character_assets/king/up_1.png"
+        ],
+        "down": [
+          "character_assets/king/down_0.png",
+          "character_assets/king/down_1.png"
+        ],
+        "left": [
+          "character_assets/king/left_0.png",
+          "character_assets/king/left_1.png"
+        ],
+        "right": [
+          "character_assets/king/right_0.png",
+          "character_assets/king/right_1.png"
+        ]
+      }
+    },
+    "knight": {
+      "name": "Knight",
+      "icon": "character_assets/knight/idle.png",
+      "tooltip": "HP: 150\nSpeed: 175\nStarting Weapon: Mace",
+      "hp" : [150],
+      "speed": 175,
+      "sprite_size": [32, 32],
+      "starting_weapon": "mace",
+      "animation_speed": 0.15,
+      "animations": {
+        "idle": [
+          "character_assets/knight/idle.png"
+        ],
+        "up": [
+          "character_assets/knight/up_0.png",
+          "character_assets/knight/up_1.png"
+        ],
+        "down": [
+          "character_assets/knight/down_0.png",
+          "character_assets/knight/down_1.png"
+        ],
+        "left": [
+          "character_assets/knight/left_0.png",
+          "character_assets/knight/left_1.png"
+        ],
+        "right": [
+          "character_assets/knight/right_0.png",
+          "character_assets/knight/right_1.png"
+        ]
+      }
+    },
+    "thief": {
+      "name": "Thief",
+      "icon": "character_assets/thief/idle.png",
+      "tooltip": "HP: 75\nSpeed: 225\nStarting Weapon: Chakram",
+      "hp" : [75],
+      "speed": 225,
+      "sprite_size": [32, 32],
+      "starting_weapon": "chakram",
+      "animation_speed": 0.15,
+      "animations": {
+        "idle": [
+          "character_assets/thief/idle.png"
+        ],
+        "up": [
+          "character_assets/thief/up_0.png",
+          "character_assets/thief/up_1.png"
+        ],
+        "down": [
+          "character_assets/thief/down_0.png",
+          "character_assets/thief/down_1.png"
+        ],
+        "left": [
+          "character_assets/thief/left_0.png",
+          "character_assets/thief/left_1.png"
+        ],
+        "right": [
+          "character_assets/thief/right_0.png",
+          "character_assets/thief/right_1.png"
+        ]
+      }
+    },
+    "wizard": {
+      "name": "Wizard",
+      "icon": "character_assets/wizard/idle.png",
+      "tooltip": "HP: 50\nSpeed: 200\nStarting Weapon: Downpour",
+      "hp" : [50],
+      "speed": 200,
+      "sprite_size": [32, 32],
+      "starting_weapon": "downpour",
+      "animation_speed": 0.15,
+      "animations": {
+        "idle": [
+          "character_assets/wizard/idle.png"
+        ],
+        "up": [
+          "character_assets/wizard/up_0.png",
+          "character_assets/wizard/up_1.png"
+        ],
+        "down": [
+          "character_assets/wizard/down_0.png",
+          "character_assets/wizard/down_1.png"
+        ],
+        "left": [
+          "character_assets/wizard/left_0.png",
+          "character_assets/wizard/left_1.png"
+        ],
+        "right": [
+          "character_assets/wizard/right_0.png",
+          "character_assets/wizard/right_1.png"
+        ]
+      }
+    }
+  }
+}

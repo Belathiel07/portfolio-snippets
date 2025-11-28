@@ -1,0 +1,20 @@
+{
+  "assets": {
+    "background": "assets/ui_assets/menu_background.jpg",
+    "button_base": "assets/ui_assets/button/button_base.png",
+    "button_hover": "assets/ui_assets/button/button_hover.png",
+    "button_select": "assets/ui_assets/button/button_selected.png",
+    "button_label": "assets/ui_assets/button/button_selected.png",
+    "text_box": "assets/ui_assets/button/unselected_checkbox.png",
+    "checkbox_selected": "assets/ui_assets/button/selected_checkbox.png",
+    "checkbox_unselected": "assets/ui_assets/button/unselected_checkbox.png",
+    "slider_cap_left": "assets/ui_assets/button/slider/slider_cap_left.png",
+    "slider_full": "assets/ui_assets/button/slider/slider_full.png",
+    "slider_button": "assets/ui_assets/button/slider/slider_button.png",
+    "slider_empty": "assets/ui_assets/button/slider/slider_empty.png",
+    "slider_cap_right": "assets/ui_assets/button/slider/slider_cap_right.png",
+    "cursor_default": "assets/cursor/cursor_default.png",
+    "cursor_clicked": "assets/cursor/cursor_clicked.png",
+    "cursor_target": "assets/cursor/cursor_target.png"
+  }
+}

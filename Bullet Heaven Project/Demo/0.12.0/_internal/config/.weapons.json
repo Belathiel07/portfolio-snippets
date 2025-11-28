@@ -1,0 +1,668 @@
+{
+  "weapons": {
+    "mace": {
+      "name": "Mace",
+      "icon": "weapon_assets/mace.png",
+      "type": "melee",
+      "image": "weapon_assets/mace.png",
+      "tooltip": "Targeting: Mouse Aim\nType: Melee",
+      "mouse_aim": true,
+      "animated": false,
+      "target_area": null,
+      "base_rotation_offset": 45.0,
+      "base_damage": 20,
+      "base_cooldown": 2.0,
+      "base_knockback": 0.0,
+      "base_swing_arc": 60,
+      "levels": [
+        {
+          "level": 1,
+          "damage_multiplier": 1.0,
+          "cooldown_reduction": 0.0,
+          "area_increase": 40.0,
+          "knockback_increase": 0.0,
+          "swing_arc_increase": 0.0,
+          "tooltip": "Targeting: Mouse Aim\nType: Melee"
+        },
+        {
+          "level": 2,
+          "damage_multiplier": 2.0,
+          "cooldown_reduction": 0.0,
+          "area_increase": 50.0,
+          "knockback_increase": 0.0,
+          "swing_arc_increase": 20,
+          "tooltip": "Damage increase\nArea increase\nSwing Arc increase"
+        },
+        {
+          "level": 3,
+          "damage_multiplier": 2.0,
+          "cooldown_reduction": 0.25,
+          "area_increase": 60.0,
+          "knockback_increase": 0.0,
+          "swing_arc_increase":20,
+          "tooltip": "Cooldown reduction\nArea increase"
+        },
+        {
+          "level": 4,
+          "damage_multiplier": 3.0,
+          "cooldown_reduction": 0.25,
+          "area_increase": 70.0,
+          "knockback_increase": 0.0,
+          "swing_arc_increase": 40,
+          "tooltip": "Damage increase\nArea increase\nSwing Arc increase"
+        },
+        {
+          "level": 5,
+          "damage_multiplier": 3.0,
+          "cooldown_reduction": 0.5,
+          "area_increase": 80.0,
+          "knockback_increase": 0.0,
+          "swing_arc_increase": 40,
+          "tooltip": "Cooldown reduction\nArea increase"
+        },
+        {
+          "level": 6,
+          "damage_multiplier": 5.0,
+          "cooldown_reduction": 0.5,
+          "area_increase": 120.0,
+          "knockback_increase": 0.0,
+          "swing_arc_increase": 60,
+          "tooltip": "Damage increase\nArea increase\nSwing Arc increase"
+        }
+      ]
+    },
+    "sword": {
+      "name": "Sword",
+      "icon": "weapon_assets/sword.png",
+      "type": "melee",
+      "image": "weapon_assets/sword.png",
+      "tooltip": "Targeting: Upwards\nType: Melee",
+      "mouse_aim": false,
+      "animated": false,
+      "target_area": "absolute_up",
+      "base_rotation_offset": 45.0,
+      "base_damage": 20,
+      "base_cooldown": 3.0,
+      "base_knockback": 0.0,
+      "base_swing_arc": 60,
+      "levels": [
+        {
+          "level": 1,
+          "damage_multiplier": 1.0,
+          "cooldown_reduction": 0.0,
+          "area_increase": 40.0,
+          "knockback_increase": 0.0,
+          "swing_arc_increase": 0.0,
+          "target_area_change": "absolute_up",
+          "tooltip": "Targeting: Upwards\nType: Melee"
+        },
+        {
+          "level": 2,
+          "damage_multiplier": 2.0,
+          "cooldown_reduction": 0.33,
+          "area_increase": 50.0,
+          "knockback_increase": 0.0,
+          "swing_arc_increase": 20,
+          "target_area_change": "absolute_up",
+          "tooltip": "Damage increase\nCooldown reduction\nArea increase\nSwing Arc increase"
+        },
+        {
+          "level": 3,
+          "damage_multiplier": 2.0,
+          "cooldown_reduction": 0.33,
+          "area_increase": 60.0,
+          "knockback_increase": 0.0,
+          "swing_arc_increase":20,
+          "target_area_change": "absolute_up_down",
+          "tooltip": "Area increase\nAlso swings downwards"
+        },
+        {
+          "level": 4,
+          "damage_multiplier": 3.0,
+          "cooldown_reduction": 0.66,
+          "area_increase": 70.0,
+          "knockback_increase": 0.0,
+          "swing_arc_increase": 40,
+          "target_area_change": "absolute_up_down",
+          "tooltip": "Damage increase\nCooldown reduction\nArea increase\nSwing Arc increase"
+        },
+        {
+          "level": 5,
+          "damage_multiplier": 3.0,
+          "cooldown_reduction": 0.66,
+          "area_increase": 80.0,
+          "knockback_increase": 0.0,
+          "swing_arc_increase": 40,
+          "target_area_change": "absolute_up_down",
+          "tooltip": "Area increase"
+        },
+        {
+          "level": 6,
+          "damage_multiplier": 5.0,
+          "cooldown_reduction": 1.0,
+          "area_increase": 120.0,
+          "knockback_increase": 0.0,
+          "swing_arc_increase": 60,
+          "target_area_change": "absolute_up_down_left_right",
+          "tooltip": "Damage increase\nCooldown reduction\nArea increase\nSwing Arc increase\nAlso swings left and right"
+        }
+      ]
+    },
+    "polearm": {
+      "name": "Polearm",
+      "icon": "weapon_assets/polearm.png",
+      "type": "melee",
+      "image": "weapon_assets/polearm.png",
+      "tooltip": "Targeting: Front\nType: Melee",
+      "mouse_aim": false,
+      "animated": false,
+      "target_area": "relative_front",
+      "base_rotation_offset": 315.0,
+      "base_damage": 20,
+      "base_cooldown": 2.0,
+      "base_knockback": 0.0,
+      "base_swing_arc": 60,
+      "levels": [
+        {
+          "level": 1,
+          "damage_multiplier": 1.0,
+          "cooldown_reduction": 0.0,
+          "area_increase": 60.0,
+          "knockback_increase": 0.0,
+          "swing_arc_increase": 0.0,
+          "target_area_change": "relative_front",
+          "tooltip": "Targeting: Mouse Aim\nType: Melee"
+        },
+        {
+          "level": 2,
+          "damage_multiplier": 2.0,
+          "cooldown_reduction": 0.0,
+          "area_increase": 70.0,
+          "knockback_increase": 0.0,
+          "swing_arc_increase": 20,
+          "target_area_change": "relative_front",
+          "tooltip": "Damage increase\nArea increase\nSwing Arc increase"
+        },
+        {
+          "level": 3,
+          "damage_multiplier": 2.0,
+          "cooldown_reduction": 0.25,
+          "area_increase": 80.0,
+          "knockback_increase": 0.0,
+          "swing_arc_increase":20,
+          "target_area_change": "relative_front",
+          "tooltip": "Cooldown reduction\nArea increase"
+        },
+        {
+          "level": 4,
+          "damage_multiplier": 3.0,
+          "cooldown_reduction": 0.25,
+          "area_increase": 90.0,
+          "knockback_increase": 0.0,
+          "swing_arc_increase": 40,
+          "target_area_change": "relative_front",
+          "tooltip": "Damage increase\nArea increase\nSwing Arc increase"
+        },
+        {
+          "level": 5,
+          "damage_multiplier": 3.0,
+          "cooldown_reduction": 0.5,
+          "area_increase": 100.0,
+          "knockback_increase": 0.0,
+          "swing_arc_increase": 40,
+          "target_area_change": "relative_front",
+          "tooltip": "Cooldown reduction\nArea increase"
+        },
+        {
+          "level": 6,
+          "damage_multiplier": 5.0,
+          "cooldown_reduction": 0.5,
+          "area_increase": 140.0,
+          "knockback_increase": 0.0,
+          "swing_arc_increase": 60,
+          "target_area_change": "relative_front_left_right",
+          "tooltip": "Damage increase\nArea increase\nSwing Arc increase\nAlso swings left and right"
+        }
+      ]
+    },
+
+    "trident": {
+      "name": "Trident",
+      "icon": "weapon_assets/trident.png",
+      "type": "projectile",
+      "image": "weapon_assets/trident.png",
+      "tooltip": "Targeting: Closest Enemy\nType: Projectile",
+      "bounce": false,
+      "mouse_aim": false,
+      "animated": false,
+      "base_rotation_offset": 45.0,
+      "base_damage": 50,
+      "base_cooldown": 2.0,
+      "base_pierce_count": 1,
+      "base_projectile_speed": 300.0,
+      "base_range": 500.0,
+      "base_duration": 5.0,
+      "target_area": null,
+      "levels": [
+        {
+          "level": 1,
+          "damage_multiplier": 1.0,
+          "cooldown_reduction": 0.0,
+          "pierce_increase": 0,
+          "tooltip": "Targeting: Closest Enemy\nType: Projectile"
+        },
+        {
+          "level": 2,
+          "damage_multiplier": 1.0,
+          "cooldown_reduction": 0.0,
+          "pierce_increase": 1,
+          "tooltip": "Piercing increase"
+        },
+        {
+          "level": 3,
+          "damage_multiplier": 2.0,
+          "cooldown_reduction": 0.25,
+          "pierce_increase": 1,
+          "tooltip": "Damage increase\nCooldown reduction"
+        },
+        {
+          "level": 4,
+          "damage_multiplier": 2.0,
+          "cooldown_reduction": 0.25,
+          "pierce_increase": 2,
+          "tooltip": "Piercing increase"
+        },
+        {
+          "level": 5,
+          "damage_multiplier": 3.0,
+          "cooldown_reduction": 0.5,
+          "pierce_increase": 2,
+          "tooltip": "Damage increase\nCooldown reduction"
+        },
+        {
+          "level": 6,
+          "damage_multiplier": 5.0,
+          "cooldown_reduction": 0.5,
+          "pierce_increase": 3,
+          "tooltip": "Damage increase\nPiercing increase"
+        }
+      ]
+    },
+    "throwing_knife": {
+      "name": "Throwing Knife",
+      "icon": "weapon_assets/throwing_knife.png",
+      "type": "projectile",
+      "image": "weapon_assets/throwing_knife.png",
+      "tooltip": "Targeting: Closest Enemy\nType: Projectile\n(Bouncing)",
+      "bounce": true,
+      "mouse_aim": false,
+      "animated": false,
+      "base_rotation_offset": 315.0,
+      "base_damage": 20,
+      "base_cooldown": 3.0,
+      "base_pierce_count": 1,
+      "base_projectile_speed": 300.0,
+      "base_range": 500.0,
+      "base_duration": 10.0,
+      "target_area": null,
+      "levels": [
+        {
+          "level": 1,
+          "damage_multiplier": 1.0,
+          "cooldown_reduction": 0.0,
+          "pierce_increase": 0,
+          "tooltip": "Targeting: Closest Enemy\nType: Projectile (Bouncing)"
+        },
+        {
+          "level": 2,
+          "damage_multiplier": 1.0,
+          "cooldown_reduction": 0.0,
+          "pierce_increase": 1,
+          "tooltip": "Bounce increase"
+        },
+        {
+          "level": 3,
+          "damage_multiplier": 2.0,
+          "cooldown_reduction": 0.25,
+          "pierce_increase": 2,
+          "tooltip": "Damage increase\nCooldown reduction\nBounce increase"
+        },
+        {
+          "level": 4,
+          "damage_multiplier": 2.0,
+          "cooldown_reduction": 0.25,
+          "pierce_increase": 3,
+          "tooltip": "Bounce increase"
+        },
+        {
+          "level": 5,
+          "damage_multiplier": 3.0,
+          "cooldown_reduction": 0.5,
+          "pierce_increase": 4,
+          "tooltip": "Damage increase\nCooldown reduction\nBounce increase"
+        },
+        {
+          "level": 6,
+          "damage_multiplier": 3.0,
+          "cooldown_reduction": 0.5,
+          "pierce_increase": 5,
+          "tooltip": "Damage increase\nBounce increase"
+        }
+      ]
+    },
+
+    "chakram": {
+      "name": "Chakram",
+      "icon": "weapon_assets/chakram.png",
+      "type": "orbital",
+      "image": "weapon_assets/chakram.png",
+      "tooltip": "Targeting: None\nType: Orbital",
+      "mouse_aim": false,
+      "animated": false,
+      "base_rotation_offset": 0.0,
+      "base_damage": 20,
+      "base_cooldown": 10.0,
+      "base_knockback": 0.0,
+      "base_orbitals": 1,
+      "base_orbit_speed": 100,
+      "base_orbit_radius": 100.0,
+      "base_duration": 5.0,
+      "levels": [
+        {
+          "level": 1,
+          "damage_multiplier": 1.0,
+          "cooldown_reduction": 0.0,
+          "orbitals_increase": 0,
+          "orbit_speed_increase": 0.0,
+          "orbit_radius_increase": 5.0,
+          "duration_increase": 0.0,
+          "tooltip": "Targeting: None\nType: Orbital"
+        },
+        {
+          "level": 2,
+          "damage_multiplier": 1.0,
+          "cooldown_reduction": 1.0,
+          "orbitals_increase": 1,
+          "orbit_speed_increase": 20.0,
+          "orbit_radius_increase": 10.0,
+          "duration_increase": 0.0,
+          "tooltip": "Cooldown reduction\nOrbitals Number increase\nOrbital Speed increase\nOrbital Radius increase"
+        },
+        {
+          "level": 3,
+          "damage_multiplier": 1.5,
+          "cooldown_reduction": 1.0,
+          "orbitals_increase": 0,
+          "orbit_speed_increase": 40.0,
+          "orbit_radius_increase": 15.0,
+          "duration_increase": 1.0,
+          "tooltip": "Damage increase\nOrbital Speed increase\n Orbital Radius increase\nDuration increase"
+        },
+        {
+          "level": 4,
+          "damage_multiplier": 1.5,
+          "cooldown_reduction": 1.0,
+          "orbitals_increase": 1,
+          "orbit_speed_increase": 60.0,
+          "orbit_radius_increase": 20.0,
+          "duration_increase": 1.0,
+          "tooltip": "Orbitals Number increase\nOrbital Speed increase\nOrbital Radius increase"
+        },
+        {
+          "level": 5,
+          "damage_multiplier": 1.5,
+          "cooldown_reduction": 1.0,
+          "orbitals_increase": 0,
+          "orbit_speed_increase": 80.0,
+          "orbit_radius_increase": 25.0,
+          "duration_increase": 2.0,
+          "tooltip": "Orbital Speed increase\n Orbital Radius increase\nDuration increase"
+        },
+        {
+          "level": 6,
+          "damage_multiplier": 2.0,
+          "cooldown_reduction": 1.0,
+          "orbitals_increase": 2,
+          "orbit_speed_increase": 100.0,
+          "orbit_radius_increase": 30.0,
+          "duration_increase": 3.0,
+          "tooltip": "Damage increase\nOrbitals Number increase\nOrbital Speed increase\nOrbital Radius increase\nDuration increase"
+        }
+      ]
+    },
+    "arcane_sunder": {
+      "name": "Arcane Sunder",
+      "icon": "weapon_assets/arcane_sunder/2.png",
+      "type": "orbital",
+      "image": "weapon_assets/arcane_sunder/2.png",
+      "tooltip": "Targeting: None\nType: Orbital",
+      "mouse_aim": false,
+      "animated": true,
+      "animation_speed": 20.0,
+      "animation_key": [
+        "assets/weapon_assets/arcane_sunder/0.png",
+        "assets/weapon_assets/arcane_sunder/1.png",
+        "assets/weapon_assets/arcane_sunder/2.png",
+        "assets/weapon_assets/arcane_sunder/3.png",
+        "assets/weapon_assets/arcane_sunder/4.png",
+        "assets/weapon_assets/arcane_sunder/5.png",
+        "assets/weapon_assets/arcane_sunder/6.png",
+        "assets/weapon_assets/arcane_sunder/7.png",
+        "assets/weapon_assets/empty_frame.png",
+        "assets/weapon_assets/empty_frame.png",
+        "assets/weapon_assets/empty_frame.png",
+        "assets/weapon_assets/empty_frame.png"
+      ],
+      "base_rotation_offset": 0.0,
+      "base_damage": 30,
+      "base_cooldown": 4.0,
+      "base_knockback": 0.0,
+      "base_orbitals": 1,
+      "base_orbit_radius": 0.0,
+      "base_duration": 0.6,
+      "levels": [
+        {
+          "level": 1,
+          "damage_multiplier": 1.0,
+          "cooldown_reduction": 0.0,
+          "area_increase": 150.0,
+          "duration_increase": 0.0,
+          "tooltip": "Targeting: None\nType: Orbital"
+        },
+        {
+          "level": 2,
+          "damage_multiplier": 1.0,
+          "cooldown_reduction": 1.0,
+          "area_increase": 165.0,
+          "duration_increase": 0.0,
+          "tooltip": "Cooldown reduction\nOrbital Radius increase"
+        },
+        {
+          "level": 3,
+          "damage_multiplier": 1.5,
+          "cooldown_reduction": 1.0,
+          "area_increase": 180.0,
+          "duration_increase": 0.6,
+          "tooltip": "Damage increase\nOrbital Radius increase"
+        },
+        {
+          "level": 4,
+          "damage_multiplier": 1.5,
+          "cooldown_reduction": 1.0,
+          "area_increase": 195.0,
+          "duration_increase": 0.6,
+          "tooltip": "Orbitals Number increase\nOrbital Radius increase"
+        },
+        {
+          "level": 5,
+          "damage_multiplier": 1.5,
+          "cooldown_reduction": 1.0,
+          "area_increase": 210.0,
+          "duration_increase": 1.2,
+          "tooltip": "Orbital Speed increase\nOrbital Radius increase\nDuration increase"
+        },
+        {
+          "level": 6,
+          "damage_multiplier": 2.0,
+          "cooldown_reduction": 1.0,
+          "area_increase": 225.0,
+          "duration_increase": 1.2,
+          "tooltip": "Damage increase\nOrbital Radius increase\nDuration increase"
+        }
+      ]
+    },
+
+    "downpour": {
+      "name": "Downpour",
+      "icon": "weapon_assets/downpour/8.png",
+      "type": "aoe",
+      "image": "weapon_assets/downpour/8.png",
+      "tooltip": "Targeting: Mouse Aim\nType: AoE",
+      "mouse_aim": true,
+      "animated": true,
+      "animation_speed": 20.0,
+      "animation_key": [
+        "assets/weapon_assets/downpour/0.png",
+        "assets/weapon_assets/downpour/1.png",
+        "assets/weapon_assets/downpour/2.png",
+        "assets/weapon_assets/downpour/3.png",
+        "assets/weapon_assets/downpour/4.png",
+        "assets/weapon_assets/downpour/5.png",
+        "assets/weapon_assets/downpour/6.png",
+        "assets/weapon_assets/downpour/7.png",
+        "assets/weapon_assets/downpour/8.png",
+        "assets/weapon_assets/downpour/9.png",
+        "assets/weapon_assets/downpour/10.png",
+        "assets/weapon_assets/downpour/11.png",
+        "assets/weapon_assets/downpour/12.png",
+        "assets/weapon_assets/downpour/13.png",
+        "assets/weapon_assets/downpour/14.png",
+        "assets/weapon_assets/downpour/15.png",
+        "assets/weapon_assets/downpour/16.png"
+      ],
+      "base_damage": 25,
+      "base_cooldown": 3.5,
+      "base_duration": 0.85,
+      "base_area_increase": 0,
+      "levels": [
+        {
+          "level": 1,
+          "damage_multiplier": 1.0,
+          "area_increase": 30,
+          "tooltip": "Targeting: Mouse Aim\nType: AoE"
+        },
+        {
+          "level": 2,
+          "damage_multiplier": 1.33,
+          "area_increase": 60,
+          "tooltip": "Damage increase\nArea increase"
+        },
+        {
+          "level": 3,
+          "damage_multiplier": 1.66,
+          "area_increase": 90,
+          "tooltip": "Damage increase\nArea increase"
+        },
+        {
+          "level": 4,
+          "damage_multiplier": 2.0,
+          "area_increase": 120,
+          "tooltip": "Damage increase\nArea increase"
+        },
+        {
+          "level": 5,
+          "damage_multiplier": 2.33,
+          "area_increase": 150,
+          "tooltip": "Damage increase\nArea increase"
+        },
+        {
+          "level": 6,
+          "damage_multiplier": 2.66,
+          "area_increase": 200,
+          "tooltip": "Damage increase\nArea increase"
+        }
+      ]
+    },
+    "water_splash": {
+      "name": "Water Splash",
+      "icon": "weapon_assets/water_splash/8.png",
+      "type": "aoe",
+      "image": "weapon_assets/water_splash/8.png",
+      "tooltip": "Targeting: Random Enemy\nType: AoE",
+      "mouse_aim": false,
+      "target_random_enemy": true,
+      "num_spawns": 1,
+      "animated": true,
+      "random_initial_rotation": true,
+      "animation_speed": 20.0,
+      "animation_key": [
+        "assets/weapon_assets/water_splash/0.png",
+        "assets/weapon_assets/water_splash/1.png",
+        "assets/weapon_assets/water_splash/2.png",
+        "assets/weapon_assets/water_splash/3.png",
+        "assets/weapon_assets/water_splash/4.png",
+        "assets/weapon_assets/water_splash/5.png",
+        "assets/weapon_assets/water_splash/6.png",
+        "assets/weapon_assets/water_splash/7.png",
+        "assets/weapon_assets/water_splash/8.png",
+        "assets/weapon_assets/water_splash/9.png",
+        "assets/weapon_assets/water_splash/10.png",
+        "assets/weapon_assets/water_splash/11.png",
+        "assets/weapon_assets/water_splash/12.png",
+        "assets/weapon_assets/water_splash/13.png",
+        "assets/weapon_assets/water_splash/14.png",
+        "assets/weapon_assets/water_splash/15.png",
+        "assets/weapon_assets/water_splash/16.png",
+        "assets/weapon_assets/water_splash/17.png"
+      ],
+      "base_damage": 25,
+      "base_cooldown": 3.5,
+      "base_duration": 0.85,
+      "base_area_increase": 0,
+      "levels": [
+        {
+          "level": 1,
+          "damage_multiplier": 1.0,
+          "area_increase": 5,
+          "num_spawns_increase": 0,
+          "tooltip": "Targeting: Random Enemy\nType: AoE"
+        },
+        {
+          "level": 2,
+          "damage_multiplier": 1.25,
+          "area_increase": 10,
+          "num_spawns_increase": 1,
+          "tooltip": "Damage increase\nArea increase\nNumber of instances increase"
+        },
+        {
+          "level": 3,
+          "damage_multiplier": 1.5,
+          "area_increase": 15,
+          "num_spawns_increase": 1,
+          "tooltip": "Damage increase\nArea increase"
+        },
+        {
+          "level": 4,
+          "damage_multiplier": 1.75,
+          "area_increase": 20,
+          "num_spawns_increase": 2,
+          "tooltip": "Damage increase\nArea increase\nNumber of instances increase"
+        },
+        {
+          "level": 5,
+          "damage_multiplier": 2.0,
+          "area_increase": 25,
+          "num_spawns_increase": 2,
+          "tooltip": "Damage increase\nArea increase"
+        },
+        {
+          "level": 6,
+          "damage_multiplier": 2.5,
+          "area_increase": 30,
+          "num_spawns_increase": 3,
+          "tooltip": "Damage increase\nArea increase\nNumber of instances increase"
+        }
+      ]
+    }
+  }
+}

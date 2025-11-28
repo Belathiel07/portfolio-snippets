@@ -1,0 +1,36 @@
+{
+  "neutral_items": {
+    "healing_potion": {
+      "name": "Healing Potion",
+      "icon": "neutral_items/healing_potion.png",
+      "tooltip": "Restores 25 HP",
+      "effects": [
+        {"type": "instant_heal", "amount": 25}
+      ]
+    },
+    "attraction_potion": {
+      "name": "Attraction Potion",
+      "icon": "neutral_items/attraction_potion.png",
+      "tooltip": "Increases pick up radius",
+      "effects": [
+        {"type": "temp_buff", "stat": "pickup_range", "value": 300, "duration": 15.0}
+      ]
+    },
+    "speed_potion": {
+      "name": "Speed Potion",
+      "icon": "neutral_items/speed_potion.png",
+      "tooltip": "Increases movement speed",
+      "effects": [
+        {"type": "temp_buff", "stat": "speed", "value": 75, "duration": 30.0}
+      ]
+    },
+    "strength_potion": {
+      "name": "Strength Potion",
+      "icon": "neutral_items/strength_potion.png",
+      "tooltip": "Temporarily increases damage",
+      "effects": [
+         {"type": "temp_buff", "stat": "damage_multiplier", "value": 0.20, "duration": 30.0}
+      ]
+    }
+  }
+}

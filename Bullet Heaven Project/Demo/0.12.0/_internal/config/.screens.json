@@ -1,0 +1,702 @@
+{
+  "button": {
+    "back": {
+      "text": "Back",
+      "type": "button",
+      "rect": [81, 11, 93, 17],
+      "options": null,
+      "enable_flags": null,
+      "callback": "back_callback"
+    },
+    "stage_select": {
+      "text": "Stage Select",
+      "type": "button",
+      "rect": [36, 26, 64, 40],
+      "options": null,
+      "enable_flags": null,
+      "callback": "stage_select_callback"
+    },
+
+    "start_run": {
+      "text": "Start Run",
+      "type": "conditional_button",
+      "rect": [39, 83, 61, 95],
+      "options": null,
+      "enable_flags": ["game_data.STAGE", "game_data.CHARACTER"],
+      "callback": "start_run_callback"
+    },
+
+    "archive": {
+      "text": "Archive",
+      "type": "button",
+      "rect": [39, 44, 61, 56],
+      "options": null,
+      "enable_flags": null,
+      "callback": "archive_callback"
+    },
+    "characters_label": {
+      "text": "Characters",
+      "type": "label",
+      "rect": [23, 18, 39, 26],
+      "options": null,
+      "enable_flags": null,
+      "callback": null
+    },
+    "weapons_label": {
+      "text": "Weapons",
+      "type": "label",
+      "rect": [42, 18, 58, 26],
+      "options": null,
+      "enable_flags": null,
+      "callback": null
+    },
+    "stages_label": {
+      "text": "Stages",
+      "type": "label",
+      "rect": [60, 18, 76, 26],
+      "options": null,
+      "enable_flags": null,
+      "callback": null
+    },
+
+    "settings": {
+      "text": "Settings",
+      "type": "button",
+      "rect": [39, 58, 61, 70],
+      "options": null,
+      "enable_flags": null,
+      "callback": "settings_callback"
+    },
+    "display": {
+      "text": "Display",
+      "type": "button",
+      "rect": [39, 30, 61, 42],
+      "options": null,
+      "enable_flags": null,
+      "callback": "display_callback"
+    },
+    "resolution_label": {
+      "text": "Resolution",
+      "type": "label",
+      "rect": [25, 30, 41, 38],
+      "options": null,
+      "enable_flags": null,
+      "callback": null
+    },
+    "resolution": {
+      "text": null,
+      "type": "dropdown",
+      "rect": [58, 30, 74, 38],
+      "options": ["800x600", "1024x768", "1280x720", "1920x1080", "2560x1080"],
+      "enable_flags": null,
+      "callback": "resolution_callback"
+    },
+    "display_mode_label": {
+      "text": "Display Mode",
+      "type": "label",
+      "rect": [25, 40, 41, 48],
+      "options": null,
+      "enable_flags": null,
+      "callback": null
+    },
+    "display_mode": {
+      "text": null,
+      "type": "dropdown",
+      "rect": [58, 40, 74, 48],
+      "options": ["Fullscreen", "Borderless", "Windowed"],
+      "enable_flags": null,
+      "callback": "display_mode_callback"
+    },
+    "frame_rate_label": {
+      "text": "Frame Rate",
+      "type": "label",
+      "rect": [25, 50, 41, 58],
+      "options": null,
+      "enable_flags": null,
+      "callback": null
+    },
+    "frame_rate": {
+      "text": null,
+      "type": "dropdown",
+      "rect": [58, 50, 74, 58],
+      "options": ["Unlimited", "280", "165", "60", "30"],
+      "enable_flags": null,
+      "callback": "frame_rate_callback"
+    },
+    "show_fps_label": {
+      "text": "Show FPS",
+      "type": "label",
+      "rect": [25, 60, 41, 68],
+      "options": null,
+      "enable_flags": null,
+      "callback": null
+    },
+    "show_fps": {
+      "text": null,
+      "type": "checkbox",
+      "rect": [64, 61, 68, 67],
+      "options": null,
+      "enable_flags": null,
+      "callback": "show_fps_callback"
+    },
+    "vsync_label": {
+      "text": "V-sync",
+      "type": "label",
+      "rect": [25, 70, 41, 78],
+      "options": null,
+      "enable_flags": null,
+      "callback": null
+    },
+    "vsync": {
+      "text": null,
+      "type": "checkbox",
+      "rect": [64, 71, 68, 77],
+      "options": null,
+      "enable_flags": null,
+      "callback": "vsync_callback"
+    },
+
+    "audio": {
+      "text": "Audio",
+      "type": "button",
+      "rect": [39, 44, 61, 56],
+      "options": null,
+      "enable_flags": null,
+      "callback": "audio_callback"
+    },
+    "master_label": {
+      "text": "Master",
+      "type": "label",
+      "rect": [25, 30, 41, 38],
+      "options": null,
+      "enable_flags": null,
+      "callback": null
+    },
+    "master_volume": {
+      "text": null,
+      "type": "slider",
+      "rect": [54, 30, 78, 38],
+      "options": null,
+      "enable_flags": null,
+      "callback": "master_volume_callback"
+    },
+    "master_volume_box": {
+      "text": null,
+      "type": "text_box",
+      "rect": [79, 29, 84, 38],
+      "options": null,
+      "enable_flags": null,
+      "input_type": "number",
+      "callback": "master_volume_box"
+    },
+    "music_label": {
+      "text": "Music",
+      "type": "label",
+      "rect": [25, 40, 41, 48],
+      "options": null,
+      "enable_flags": null,
+      "callback": null
+    },
+    "music_volume": {
+      "text": null,
+      "type": "slider",
+      "rect": [54, 40, 78, 48],
+      "options": null,
+      "enable_flags": null,
+      "callback": "music_volume_callback"
+    },
+    "music_volume_box": {
+      "text": null,
+      "type": "text_box",
+      "rect": [79, 39, 84, 48],
+      "options": null,
+      "enable_flags": null,
+      "input_type": "number",
+      "callback": "music_volume_box"
+    },
+    "sfx_label": {
+      "text": "SFX",
+      "type": "label",
+      "rect": [25, 50, 41, 58],
+      "options": null,
+      "enable_flags": null,
+      "callback": null
+    },
+    "sfx_volume": {
+      "text": null,
+      "type": "slider",
+      "rect": [54, 50, 78, 58],
+      "options": null,
+      "enable_flags": null,
+      "callback": "sfx_volume_callback"
+    },
+    "sfx_volume_box": {
+      "text": null,
+      "type": "text_box",
+      "rect": [79, 49, 84, 58],
+      "options": null,
+      "enable_flags": null,
+      "input_type": "number",
+      "callback": "sfx_volume_box"
+    },
+
+    "control": {
+      "text": "Control",
+      "type": "button",
+      "rect": [39, 58, 61, 70],
+      "options": null,
+      "enable_flags": null,
+      "callback": "control_callback"
+    },
+    "move_up_label": {
+      "text": "Move Up",
+      "type": "label",
+      "rect": [25, 30, 41, 38],
+      "options": null,
+      "enable_flags": null,
+      "callback": null
+    },
+    "move_up_box": {
+      "text": null,
+      "type": "text_box",
+      "rect": [63, 29, 68, 38],
+      "options": null,
+      "enable_flags": null,
+      "input_type": "keybind",
+      "callback": "move_up_box"
+    },
+    "move_down_label": {
+      "text": "Move Down",
+      "type": "label",
+      "rect": [25, 40, 41, 48],
+      "options": null,
+      "enable_flags": null,
+      "callback": null
+    },
+    "move_down_box": {
+      "text": null,
+      "type": "text_box",
+      "rect": [63, 39, 68, 48],
+      "options": null,
+      "enable_flags": null,
+      "input_type": "keybind",
+      "callback": "move_down_box"
+    },
+    "move_left_label": {
+      "text": "Move Left",
+      "type": "label",
+      "rect": [25, 50, 41, 58],
+      "options": null,
+      "enable_flags": null,
+      "callback": null
+    },
+    "move_left_box": {
+      "text": null,
+      "type": "text_box",
+      "rect": [63, 49, 68, 58],
+      "options": null,
+      "enable_flags": null,
+      "input_type": "keybind",
+      "callback": "move_left_box"
+    },
+    "move_right_label": {
+      "text": "Move Right",
+      "type": "label",
+      "rect": [25, 60, 41, 68],
+      "options": null,
+      "enable_flags": null,
+      "callback": null
+    },
+    "move_right_box": {
+      "text": null,
+      "type": "text_box",
+      "rect": [63, 59, 68, 68],
+      "options": null,
+      "enable_flags": null,
+      "input_type": "keybind",
+      "callback": "move_right_box"
+    },
+
+    "user_experience": {
+      "text": "User Experience",
+      "type": "button",
+      "rect": [39, 72, 61, 84],
+      "options": null,
+      "enable_flags": null,
+      "callback": "user_experience_callback"
+    },
+    "show_weapon_damage_label": {
+      "text": "Damage Numbers",
+      "type": "label",
+      "rect": [25, 30, 41, 38],
+      "options": null,
+      "enable_flags": null,
+      "callback": null
+    },
+    "show_weapon_damage": {
+      "text": null,
+      "type": "checkbox",
+      "rect": [64, 31, 68, 37],
+      "tooltips": "Toggle weapon damage numbers.",
+      "options": null,
+      "enable_flags": null,
+      "callback": "show_weapon_damage_callback"
+    },
+    "play_weapon_sound_label":{
+      "text": "Play Weapon Sound",
+      "type": "label",
+      "rect": [25, 40, 41, 48],
+      "options": null,
+      "enable_flags": null,
+      "callback": null
+    },
+    "play_weapon_sound": {
+      "text": null,
+      "type": "checkbox",
+      "rect": [64, 41, 68, 47],
+      "tooltips": "Toggle weapon activation sounds.",
+      "options": null,
+      "enable_flags": null,
+      "callback": "play_weapon_sound_callback"
+    },
+    "aesthetic_loading_label":{
+      "text": "Aesthetic Loading",
+      "type": "label",
+      "rect": [25, 50, 41, 58],
+      "options": null,
+      "enable_flags": null,
+      "callback": null
+    },
+    "aesthetic_loading": {
+      "text": null,
+      "type": "checkbox",
+      "rect": [64, 51, 68, 57],
+      "tooltips": "WARNING: Can cause Loading to take longer!\nForces a 0.01 second long pause between\nmessages on loading screen.",
+      "options": null,
+      "enable_flags": null,
+      "callback": "aesthetic_loading_callback"
+    },
+
+    "continue_run": {
+      "text": "Continue Run",
+      "type": "button",
+      "rect": [36, 26, 64, 40],
+      "options": null,
+      "enable_flags": null,
+      "callback": "continue_run_callback"
+    },
+    "settings_pause": {
+      "text": "Settings",
+      "type": "button",
+      "rect": [39, 44, 61, 56],
+      "options": null,
+      "enable_flags": null,
+      "callback": "settings_callback"
+    },
+    "end_run": {
+      "text": "End Run",
+      "type": "button",
+      "rect": [40, 72, 60, 82],
+      "options": null,
+      "enable_flags": null,
+      "callback": "end_run_callback"
+    },
+    "level_up_option_1": {
+      "text": null,
+      "type": "level_up",
+      "rect": [36, 37, 49, 49],
+      "tooltips": true,
+      "options": null,
+      "enable_flags": null,
+      "callback": "level_up_option_callback"
+    },
+    "level_up_option_2": {
+      "text": null,
+      "type": "level_up",
+      "rect": [51, 37, 64, 49],
+      "tooltips": true,
+      "options": null,
+      "enable_flags": null,
+      "callback": "level_up_option_callback"
+    },
+    "level_up_option_3": {
+      "text": null,
+      "type": "level_up",
+      "rect": [36, 51, 49, 63],
+      "tooltips": true,
+      "options": null,
+      "enable_flags": null,
+      "callback": "level_up_option_callback"
+    },
+    "level_up_option_4": {
+      "text": null,
+      "type": "level_up",
+      "rect": [51, 51, 64, 63],
+      "tooltips": true,
+      "options": null,
+      "enable_flags": null,
+      "callback": "level_up_option_callback"
+    },
+    "skip": {
+      "text": "Skip",
+      "type": "button",
+      "rect": [36, 66, 64, 77],
+      "options": null,
+      "enable_flags": null,
+      "callback": "skip_callback"
+    },
+
+    "return": {
+      "text": "Return",
+      "type": "button",
+      "rect": [40, 72, 60, 82],
+      "options": null,
+      "enable_flags": null,
+      "callback": "return_callback"
+    },
+    "continue": {
+      "text": "Continue",
+      "type": "button",
+      "rect": [40, 72, 60, 82],
+      "options": null,
+      "enable_flags": null,
+      "callback": "continue_callback"
+    },
+
+    "defeat": {
+       "text": "Defeat",
+      "type": "label",
+      "rect": [28, 22, 72, 44],
+      "options": null,
+      "enable_flags": null,
+      "callback": null
+    },
+    "victory": {
+       "text": "Victory",
+      "type": "label",
+      "rect": [28, 33, 72, 55],
+      "options": null,
+      "enable_flags": null,
+      "callback": null
+    },
+
+    "quit": {
+      "text": "Quit",
+      "type": "button",
+      "rect": [40, 72, 60, 82],
+      "options": null,
+      "enable_flags": null,
+      "callback": "quit_callback"
+    }
+  },
+  "screen": {
+    "menu": {
+      "buttons": [
+        "stage_select",
+        "archive",
+        "settings",
+        "quit"
+      ],
+      "grid": "False"
+    },
+    "stage_select": {
+      "buttons": [
+        "back"
+      ],
+      "grid_0": {
+        "grid_area_rect": [10, 20, 90, 80],
+        "item_type": "button_label_pair",
+        "tooltips": false,
+        "columns": 3,
+        "cell_height_ratio": 2,
+        "cell_padding_x": 2,
+        "cell_padding_y": 2,
+        "dynamic_content_source": "src.core.game_resources.manager.stages",
+        "item_callback": "select_stage_callback",
+        "selection_type": "stage"
+      }
+    },
+    "character_select": {
+      "buttons": [
+        "start_run",
+        "back"
+      ],
+      "grid_0": {
+        "grid_area_rect": [10, 20, 90, 80],
+        "item_type": "button_label_pair",
+        "tooltips": true,
+        "columns": 3,
+        "cell_height_ratio": 2,
+        "cell_padding_x": 2,
+        "cell_padding_y": 2,
+        "dynamic_content_source": "src.core.game_resources.manager.characters",
+        "item_callback": "select_character_callback",
+        "selection_type": "character"
+      }
+    },
+    "archive": {
+      "buttons": [
+        "characters_label",
+        "weapons_label",
+        "stages_label",
+        "back"
+      ],
+      "grid_0": {
+        "grid_area_rect": [25, 30, 37, 78],
+        "item_type": "button_label_pair",
+        "tooltips": true,
+        "columns": 1,
+        "cell_height_ratio": 1.5,
+        "cell_padding_x": 2,
+        "cell_padding_y": 2,
+        "dynamic_content_source": "src.core.game_resources.manager.characters",
+        "item_callback": null
+      },
+      "grid_1": {
+        "grid_area_rect": [44, 30, 56, 78],
+        "item_type": "button_label_pair",
+        "tooltips": true,
+        "columns": 1,
+        "cell_height_ratio": 1.5,
+        "cell_padding_x": 2,
+        "cell_padding_y": 2,
+        "dynamic_content_source": "src.core.game_resources.manager.weapons",
+        "item_callback": null
+      },
+      "grid_2": {
+        "grid_area_rect": [62, 30, 74, 78],
+        "item_type": "button_label_pair",
+        "tooltips": false,
+        "columns": 1,
+        "cell_height_ratio": 1.5,
+        "cell_padding_x": 2,
+        "cell_padding_y": 2,
+        "dynamic_content_source": "src.core.game_resources.manager.stages",
+        "item_callback": null
+      }
+    },
+    "settings": {
+      "buttons": [
+        "display",
+        "user_experience",
+        "audio",
+        "control",
+        "back"
+      ],
+      "grid": "False"
+    },
+    "display": {
+      "buttons": [
+        "resolution_label",
+        "resolution",
+        "display_mode_label",
+        "display_mode",
+        "frame_rate_label",
+        "frame_rate",
+        "show_fps_label",
+        "show_fps",
+        "vsync_label",
+        "vsync",
+        "back"
+      ],
+      "grid": "False"
+    },
+    "user_experience": {
+      "buttons": [
+        "show_weapon_damage_label",
+        "show_weapon_damage",
+        "play_weapon_sound_label",
+        "play_weapon_sound",
+        "aesthetic_loading_label",
+        "aesthetic_loading",
+        "back"
+      ],
+      "grid": "False"
+    },
+    "audio": {
+      "buttons": [
+        "master_label",
+        "master_volume",
+        "master_volume_box",
+        "music_label",
+        "music_volume",
+        "music_volume_box",
+        "sfx_label",
+        "sfx_volume",
+        "sfx_volume_box",
+        "back"
+      ],
+      "grid": "False"
+    },
+    "control": {
+      "buttons": [
+        "move_up_label",
+        "move_up_box",
+        "move_down_label",
+        "move_down_box",
+        "move_left_label",
+        "move_left_box",
+        "move_right_label",
+        "move_right_box",
+        "back"
+      ],
+      "grid": "False"
+    },
+    "pause": {
+      "buttons": [
+        "continue_run",
+        "settings_pause",
+        "end_run"
+      ],
+      "grid": "False"
+    },
+    "settings_pause": {
+      "buttons": [
+        "display",
+        "audio",
+        "control",
+        "back"
+      ],
+      "grid": "False"
+    },
+    "level_up": {
+      "buttons": [
+        "level_up_option_1",
+        "level_up_option_2",
+        "level_up_option_3",
+        "level_up_option_4",
+        "skip"
+      ],
+      "grid": "False"
+    },
+    "game_over": {
+      "buttons": [
+        "defeat",
+        "continue"
+      ],
+      "grid": "False"
+    },
+    "victory": {
+      "buttons": [
+        "victory",
+        "continue"
+      ],
+      "grid": "False"
+    },
+    "score": {
+      "buttons": [
+        "return"
+      ],
+      "grid_0": {
+        "grid_area_rect": [10, 20, 90, 70],
+        "item_type": "text_only",
+        "columns": 2,
+        "cell_height_ratio": 8,
+        "cell_padding_x": 2,
+        "cell_padding_y": 2,
+        "dynamic_content_source": "src.core.game_data.game_data_stats",
+        "item_callback": null
+      }
+    }
+  }
+}

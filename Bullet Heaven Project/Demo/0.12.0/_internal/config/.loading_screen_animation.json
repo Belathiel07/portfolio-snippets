@@ -1,0 +1,20 @@
+{
+  "loading_screen_animation_frames": [
+    "assets/loading_screen_animation/agis_0.png",
+    "assets/loading_screen_animation/agis_1.png",
+    "assets/loading_screen_animation/agis_2.png",
+    "assets/loading_screen_animation/agis_3.png",
+    "assets/loading_screen_animation/agis_4.png",
+    "assets/loading_screen_animation/agis_5.png",
+    "assets/loading_screen_animation/agis_6.png",
+    "assets/loading_screen_animation/agis_7.png",
+    "assets/loading_screen_animation/agis_8.png",
+    "assets/loading_screen_animation/agis_9.png",
+    "assets/loading_screen_animation/agis_10.png",
+    "assets/loading_screen_animation/agis_11.png",
+    "assets/loading_screen_animation/agis_12.png",
+    "assets/loading_screen_animation/agis_13.png",
+    "assets/loading_screen_animation/agis_14.png"
+  ],
+  "frame_duration": 0.075
+}

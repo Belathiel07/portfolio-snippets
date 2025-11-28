@@ -1,0 +1,606 @@
+{
+  "slime": {
+    "type": "melee",
+    "hp": 20,
+    "speed": 50,
+    "dmg": 10,
+    "exp": 1,
+    "animation_speed": 0.15,
+    "animations": {
+      "up": [
+        "enemy_assets/slime/up_0.png",
+        "enemy_assets/slime/up_1.png"
+      ],
+      "down": [
+        "enemy_assets/slime/down_0.png",
+        "enemy_assets/slime//down_1.png"
+      ],
+      "left": [
+        "enemy_assets/slime/left_0.png",
+        "enemy_assets/slime/left_1.png"
+      ],
+      "right": [
+        "enemy_assets/slime/right_0.png",
+        "enemy_assets/slime/right_1.png"
+      ]
+    }
+  },
+  "slime_1": {
+    "type": "melee",
+    "hp": 20,
+    "speed": 50,
+    "dmg": 10,
+    "exp": 1,
+    "animation_speed": 0.15,
+    "attack_range": 300.0,
+    "attack_cooldown": 5.0,
+    "animations": {
+      "up": [
+        "enemy_assets/slime_1/up_0.png",
+        "enemy_assets/slime_1/up_1.png",
+        "enemy_assets/slime_1/up_2.png",
+        "enemy_assets/slime_1/up_3.png",
+        "enemy_assets/slime_1/up_4.png",
+        "enemy_assets/slime_1/up_5.png",
+        "enemy_assets/slime_1/up_6.png",
+        "enemy_assets/slime_1/up_7.png"
+      ],
+      "down": [
+        "enemy_assets/slime_1/down_0.png",
+        "enemy_assets/slime_1/down_1.png",
+        "enemy_assets/slime_1/down_2.png",
+        "enemy_assets/slime_1/down_3.png",
+        "enemy_assets/slime_1/down_4.png",
+        "enemy_assets/slime_1/down_5.png",
+        "enemy_assets/slime_1/down_6.png",
+        "enemy_assets/slime_1/down_7.png"
+      ],
+      "left": [
+        "enemy_assets/slime_1/left_0.png",
+        "enemy_assets/slime_1/left_1.png",
+        "enemy_assets/slime_1/left_2.png",
+        "enemy_assets/slime_1/left_3.png",
+        "enemy_assets/slime_1/left_4.png",
+        "enemy_assets/slime_1/left_5.png",
+        "enemy_assets/slime_1/left_6.png",
+        "enemy_assets/slime_1/left_7.png"
+      ],
+      "right": [
+        "enemy_assets/slime_1/right_0.png",
+        "enemy_assets/slime_1/right_1.png",
+        "enemy_assets/slime_1/right_2.png",
+        "enemy_assets/slime_1/right_3.png",
+        "enemy_assets/slime_1/right_4.png",
+        "enemy_assets/slime_1/right_5.png",
+        "enemy_assets/slime_1/right_6.png",
+        "enemy_assets/slime_1/right_7.png"
+      ]
+    }
+  },
+  "slime_2": {
+    "type": "ranged",
+    "hp": 10,
+    "speed": 75,
+    "dmg": 10,
+    "exp": 1,
+    "animation_speed": 0.15,
+    "attack_range": 300.0,
+    "attack_cooldown": 5.0,
+    "projectile_weapon": {
+      "type": "projectile",
+      "base_damage": 10,
+      "projectile_speed": 150.0,
+      "pierce_count": 1,
+      "duration": 5.0,
+      "range": 500.0,
+      "loaded_image": "enemy_assets/slime_2/attack.png",
+      "base_rotation_offset": 90.0,
+      "area_increase": 0.0
+    },
+    "animations": {
+      "up": [
+        "enemy_assets/slime_2/up_0.png",
+        "enemy_assets/slime_2/up_1.png",
+        "enemy_assets/slime_2/up_2.png",
+        "enemy_assets/slime_2/up_3.png",
+        "enemy_assets/slime_2/up_4.png",
+        "enemy_assets/slime_2/up_5.png",
+        "enemy_assets/slime_2/up_6.png",
+        "enemy_assets/slime_2/up_7.png"
+      ],
+      "down": [
+        "enemy_assets/slime_2/down_0.png",
+        "enemy_assets/slime_2/down_1.png",
+        "enemy_assets/slime_2/down_2.png",
+        "enemy_assets/slime_2/down_3.png",
+        "enemy_assets/slime_2/down_4.png",
+        "enemy_assets/slime_2/down_5.png",
+        "enemy_assets/slime_2/down_6.png",
+        "enemy_assets/slime_2/down_7.png"
+      ],
+      "left": [
+        "enemy_assets/slime_2/left_0.png",
+        "enemy_assets/slime_2/left_1.png",
+        "enemy_assets/slime_2/left_2.png",
+        "enemy_assets/slime_2/left_3.png",
+        "enemy_assets/slime_2/left_4.png",
+        "enemy_assets/slime_2/left_5.png",
+        "enemy_assets/slime_2/left_6.png",
+        "enemy_assets/slime_2/left_7.png"
+      ],
+      "right": [
+        "enemy_assets/slime_2/right_0.png",
+        "enemy_assets/slime_2/right_1.png",
+        "enemy_assets/slime_2/right_2.png",
+        "enemy_assets/slime_2/right_3.png",
+        "enemy_assets/slime_2/right_4.png",
+        "enemy_assets/slime_2/right_5.png",
+        "enemy_assets/slime_2/right_6.png",
+        "enemy_assets/slime_2/right_7.png"
+      ]
+    }
+  },
+  "slime_3": {
+    "type": "melee",
+    "hp": 50,
+    "speed": 45,
+    "dmg": 15,
+    "exp": 1,
+    "animation_speed": 0.15,
+    "attack_range": 300.0,
+    "attack_cooldown": 5.0,
+    "animations": {
+      "up": [
+        "enemy_assets/slime_3/up_0.png",
+        "enemy_assets/slime_3/up_1.png",
+        "enemy_assets/slime_3/up_2.png",
+        "enemy_assets/slime_3/up_3.png",
+        "enemy_assets/slime_3/up_4.png",
+        "enemy_assets/slime_3/up_5.png",
+        "enemy_assets/slime_3/up_6.png",
+        "enemy_assets/slime_3/up_7.png"
+      ],
+      "down": [
+        "enemy_assets/slime_3/down_0.png",
+        "enemy_assets/slime_3/down_1.png",
+        "enemy_assets/slime_3/down_2.png",
+        "enemy_assets/slime_3/down_3.png",
+        "enemy_assets/slime_3/down_4.png",
+        "enemy_assets/slime_3/down_5.png",
+        "enemy_assets/slime_3/down_6.png",
+        "enemy_assets/slime_3/down_7.png"
+      ],
+      "left": [
+        "enemy_assets/slime_3/left_0.png",
+        "enemy_assets/slime_3/left_1.png",
+        "enemy_assets/slime_3/left_2.png",
+        "enemy_assets/slime_3/left_3.png",
+        "enemy_assets/slime_3/left_4.png",
+        "enemy_assets/slime_3/left_5.png",
+        "enemy_assets/slime_3/left_6.png",
+        "enemy_assets/slime_3/left_7.png"
+      ],
+      "right": [
+        "enemy_assets/slime_3/right_0.png",
+        "enemy_assets/slime_3/right_1.png",
+        "enemy_assets/slime_3/right_2.png",
+        "enemy_assets/slime_3/right_3.png",
+        "enemy_assets/slime_3/right_4.png",
+        "enemy_assets/slime_3/right_5.png",
+        "enemy_assets/slime_3/right_6.png",
+        "enemy_assets/slime_3/right_7.png"
+      ]
+    }
+  },
+
+  "goblin": {
+    "type": "melee",
+    "hp": 40,
+    "speed": 105,
+    "dmg": 10,
+    "exp": 1,
+    "animation_speed": 0.15,
+    "animations": {
+      "up": [
+        "enemy_assets/goblin/up_0.png",
+        "enemy_assets/goblin/up_1.png",
+        "enemy_assets/goblin/up_2.png",
+        "enemy_assets/goblin/up_3.png",
+        "enemy_assets/goblin/up_4.png",
+        "enemy_assets/goblin/up_5.png"
+      ],
+      "down": [
+        "enemy_assets/goblin/down_0.png",
+        "enemy_assets/goblin/down_1.png",
+        "enemy_assets/goblin/down_2.png",
+        "enemy_assets/goblin/down_3.png",
+        "enemy_assets/goblin/down_4.png",
+        "enemy_assets/goblin/down_5.png"
+      ],
+      "left": [
+        "enemy_assets/goblin/left_0.png",
+        "enemy_assets/goblin/left_1.png",
+        "enemy_assets/goblin/left_2.png",
+        "enemy_assets/goblin/left_3.png",
+        "enemy_assets/goblin/left_4.png",
+        "enemy_assets/goblin/left_5.png"
+      ],
+      "right": [
+        "enemy_assets/goblin/right_0.png",
+        "enemy_assets/goblin/right_1.png",
+        "enemy_assets/goblin/right_2.png",
+        "enemy_assets/goblin/right_3.png",
+        "enemy_assets/goblin/right_4.png",
+        "enemy_assets/goblin/right_5.png"
+      ]
+    }
+  },
+  "orc_1": {
+    "type": "melee",
+    "hp": 50,
+    "speed": 110,
+    "dmg": 10,
+    "exp": 1,
+    "animation_speed": 0.15,
+    "animations": {
+      "up": [
+        "enemy_assets/orc_1/up_0.png",
+        "enemy_assets/orc_1/up_1.png",
+        "enemy_assets/orc_1/up_2.png",
+        "enemy_assets/orc_1/up_3.png",
+        "enemy_assets/orc_1/up_4.png",
+        "enemy_assets/orc_1/up_5.png"
+      ],
+      "down": [
+        "enemy_assets/orc_1/down_0.png",
+        "enemy_assets/orc_1/down_1.png",
+        "enemy_assets/orc_1/down_2.png",
+        "enemy_assets/orc_1/down_3.png",
+        "enemy_assets/orc_1/down_4.png",
+        "enemy_assets/orc_1/down_5.png"
+      ],
+      "left": [
+        "enemy_assets/orc_1/left_0.png",
+        "enemy_assets/orc_1/left_1.png",
+        "enemy_assets/orc_1/left_2.png",
+        "enemy_assets/orc_1/left_3.png",
+        "enemy_assets/orc_1/left_4.png",
+        "enemy_assets/orc_1/left_5.png"
+      ],
+      "right": [
+        "enemy_assets/orc_1/right_0.png",
+        "enemy_assets/orc_1/right_1.png",
+        "enemy_assets/orc_1/right_2.png",
+        "enemy_assets/orc_1/right_3.png",
+        "enemy_assets/orc_1/right_4.png",
+        "enemy_assets/orc_1/right_5.png"
+      ]
+    }
+  },
+  "orc_2": {
+    "type": "melee",
+    "hp": 60,
+    "speed": 120,
+    "dmg": 10,
+    "exp": 1,
+    "animation_speed": 0.15,
+    "animations": {
+      "up": [
+        "enemy_assets/orc_2/up_0.png",
+        "enemy_assets/orc_2/up_1.png",
+        "enemy_assets/orc_2/up_2.png",
+        "enemy_assets/orc_2/up_3.png",
+        "enemy_assets/orc_2/up_4.png",
+        "enemy_assets/orc_2/up_5.png"
+      ],
+      "down": [
+        "enemy_assets/orc_2/down_0.png",
+        "enemy_assets/orc_2/down_1.png",
+        "enemy_assets/orc_2/down_2.png",
+        "enemy_assets/orc_2/down_3.png",
+        "enemy_assets/orc_2/down_4.png",
+        "enemy_assets/orc_2/down_5.png"
+      ],
+      "left": [
+        "enemy_assets/orc_2/left_0.png",
+        "enemy_assets/orc_2/left_1.png",
+        "enemy_assets/orc_2/left_2.png",
+        "enemy_assets/orc_2/left_3.png",
+        "enemy_assets/orc_2/left_4.png",
+        "enemy_assets/orc_2/left_5.png"
+      ],
+      "right": [
+        "enemy_assets/orc_2/right_0.png",
+        "enemy_assets/orc_2/right_1.png",
+        "enemy_assets/orc_2/right_2.png",
+        "enemy_assets/orc_2/right_3.png",
+        "enemy_assets/orc_2/right_4.png",
+        "enemy_assets/orc_2/right_5.png"
+      ]
+    }
+  },
+
+  "plant_1": {
+    "type": "melee",
+    "hp": 30,
+    "speed": 40,
+    "dmg": 15,
+    "exp": 1,
+    "animation_speed": 0.15,
+    "animations": {
+      "up": [
+        "enemy_assets/plant_1/up_0.png",
+        "enemy_assets/plant_1/up_1.png",
+        "enemy_assets/plant_1/up_2.png",
+        "enemy_assets/plant_1/up_3.png",
+        "enemy_assets/plant_1/up_4.png",
+        "enemy_assets/plant_1/up_5.png"
+      ],
+      "down": [
+        "enemy_assets/plant_1/down_0.png",
+        "enemy_assets/plant_1/down_1.png",
+        "enemy_assets/plant_1/down_2.png",
+        "enemy_assets/plant_1/down_3.png",
+        "enemy_assets/plant_1/down_4.png",
+        "enemy_assets/plant_1/down_5.png"
+      ],
+      "left": [
+        "enemy_assets/plant_1/left_0.png",
+        "enemy_assets/plant_1/left_1.png",
+        "enemy_assets/plant_1/left_2.png",
+        "enemy_assets/plant_1/left_3.png",
+        "enemy_assets/plant_1/left_4.png",
+        "enemy_assets/plant_1/left_5.png"
+      ],
+      "right": [
+        "enemy_assets/plant_1/right_0.png",
+        "enemy_assets/plant_1/right_1.png",
+        "enemy_assets/plant_1/right_2.png",
+        "enemy_assets/plant_1/right_3.png",
+        "enemy_assets/plant_1/right_4.png",
+        "enemy_assets/plant_1/right_5.png"
+      ]
+    }
+  },
+  "plant_2": {
+    "type": "ranged",
+    "hp": 40,
+    "speed": 25,
+    "dmg": 15,
+    "exp": 1,
+    "animation_speed": 0.15,
+    "attack_range": 500.0,
+    "attack_cooldown": 10.0,
+    "projectile_weapon": {
+      "type": "projectile",
+      "base_damage": 10,
+      "projectile_speed": 150.0,
+      "pierce_count": 1,
+      "duration": 5.0,
+      "range": 500.0,
+      "loaded_image": "enemy_assets/plant_2/attack.png",
+      "base_rotation_offset": 90.0,
+      "area_increase": 0.0
+    },
+    "animations": {
+      "up": [
+        "enemy_assets/plant_2/up_0.png",
+        "enemy_assets/plant_2/up_1.png",
+        "enemy_assets/plant_2/up_2.png",
+        "enemy_assets/plant_2/up_3.png",
+        "enemy_assets/plant_2/up_4.png",
+        "enemy_assets/plant_2/up_5.png"
+      ],
+      "down": [
+        "enemy_assets/plant_2/down_0.png",
+        "enemy_assets/plant_2/down_1.png",
+        "enemy_assets/plant_2/down_2.png",
+        "enemy_assets/plant_2/down_3.png",
+        "enemy_assets/plant_2/down_4.png",
+        "enemy_assets/plant_2/down_5.png"
+      ],
+      "left": [
+        "enemy_assets/plant_2/left_0.png",
+        "enemy_assets/plant_2/left_1.png",
+        "enemy_assets/plant_2/left_2.png",
+        "enemy_assets/plant_2/left_3.png",
+        "enemy_assets/plant_2/left_4.png",
+        "enemy_assets/plant_2/left_5.png"
+      ],
+      "right": [
+        "enemy_assets/plant_2/right_0.png",
+        "enemy_assets/plant_2/right_1.png",
+        "enemy_assets/plant_2/right_2.png",
+        "enemy_assets/plant_2/right_3.png",
+        "enemy_assets/plant_2/right_4.png",
+        "enemy_assets/plant_2/right_5.png"
+      ]
+    }
+  },
+  "plant_3": {
+    "type": "melee",
+    "hp": 150,
+    "speed": 50,
+    "dmg": 10,
+    "exp": 1,
+    "animation_speed": 0.15,
+    "animations": {
+      "up": [
+        "enemy_assets/plant_3/up_0.png",
+        "enemy_assets/plant_3/up_1.png",
+        "enemy_assets/plant_3/up_2.png",
+        "enemy_assets/plant_3/up_3.png",
+        "enemy_assets/plant_3/up_4.png",
+        "enemy_assets/plant_3/up_5.png"
+      ],
+      "down": [
+        "enemy_assets/plant_3/down_0.png",
+        "enemy_assets/plant_3/down_1.png",
+        "enemy_assets/plant_3/down_2.png",
+        "enemy_assets/plant_3/down_3.png",
+        "enemy_assets/plant_3/down_4.png",
+        "enemy_assets/plant_3/down_5.png"
+      ],
+      "left": [
+        "enemy_assets/plant_3/left_0.png",
+        "enemy_assets/plant_3/left_1.png",
+        "enemy_assets/plant_3/left_2.png",
+        "enemy_assets/plant_3/left_3.png",
+        "enemy_assets/plant_3/left_4.png",
+        "enemy_assets/plant_3/left_5.png"
+      ],
+      "right": [
+        "enemy_assets/plant_3/right_0.png",
+        "enemy_assets/plant_3/right_1.png",
+        "enemy_assets/plant_3/right_2.png",
+        "enemy_assets/plant_3/right_3.png",
+        "enemy_assets/plant_3/right_4.png",
+        "enemy_assets/plant_3/right_5.png"
+      ]
+    }
+  },
+
+  "bat": {
+    "type": "melee",
+    "hp": 30,
+    "speed": 100,
+    "dmg": 10,
+    "exp": 1,
+    "animation_speed": 0.1,
+    "animations": {
+      "up": [
+        "enemy_assets/bat/up_0.png",
+        "enemy_assets/bat/up_1.png",
+        "enemy_assets/bat/up_2.png"
+      ],
+      "down": [
+        "enemy_assets/bat/down_0.png",
+        "enemy_assets/bat/down_1.png",
+        "enemy_assets/bat/down_2.png"
+      ],
+      "left": [
+        "enemy_assets/bat/left_0.png",
+        "enemy_assets/bat/left_1.png",
+        "enemy_assets/bat/left_2.png"
+      ],
+      "right": [
+        "enemy_assets/bat/right_0.png",
+        "enemy_assets/bat/right_1.png",
+        "enemy_assets/bat/right_2.png"
+      ]
+    }
+  },
+  "botchling": {
+    "type": "melee",
+    "hp": 150,
+    "speed": 70,
+    "dmg": 15,
+    "exp": 1,
+    "animation_speed": 0.15,
+    "animations": {
+      "up": [
+        "enemy_assets/botchling/up_0.png",
+        "enemy_assets/botchling/up_1.png",
+        "enemy_assets/botchling/up_2.png",
+        "enemy_assets/botchling/up_3.png"
+      ],
+      "down": [
+        "enemy_assets/botchling/down_0.png",
+        "enemy_assets/botchling/down_1.png",
+        "enemy_assets/botchling/down_2.png",
+        "enemy_assets/botchling/down_3.png"
+      ],
+      "left": [
+        "enemy_assets/botchling/left_0.png",
+        "enemy_assets/botchling/left_1.png",
+        "enemy_assets/botchling/left_2.png",
+        "enemy_assets/botchling/left_3.png"
+      ],
+      "right": [
+        "enemy_assets/botchling/right_0.png",
+        "enemy_assets/botchling/right_1.png",
+        "enemy_assets/botchling/right_2.png",
+        "enemy_assets/botchling/right_3.png"
+      ]
+    }
+  },
+
+  "slime_boss": {
+    "type": "boss",
+    "hp": 1500,
+    "speed": 60,
+    "dmg": 20,
+    "exp": 50,
+    "animation_speed": 0.25,
+    "animations": {
+      "up": [
+        "enemy_assets/slime_boss/up_0.png",
+        "enemy_assets/slime_boss/up_1.png"
+      ],
+      "down": [
+        "enemy_assets/slime_boss/down_0.png",
+        "enemy_assets/slime_boss/down_1.png"
+      ],
+      "left": [
+        "enemy_assets/slime_boss/left_0.png",
+        "enemy_assets/slime_boss/left_1.png"
+      ],
+      "right": [
+        "enemy_assets/slime_boss/right_0.png",
+        "enemy_assets/slime_boss/right_1.png"
+      ]
+    }
+  },
+  "bug_bear_boss": {
+    "type": "boss",
+    "hp": 1500,
+    "speed": 60,
+    "dmg": 20,
+    "exp": 50,
+    "animation_speed": 0.25,
+    "animations": {
+      "up": [
+        "enemy_assets/bug_bear_boss/up_0.png",
+        "enemy_assets/bug_bear_boss/up_1.png"
+      ],
+      "down": [
+        "enemy_assets/bug_bear_boss/down_0.png",
+        "enemy_assets/bug_bear_boss/down_1.png"
+      ],
+      "left": [
+        "enemy_assets/bug_bear_boss/left_0.png",
+        "enemy_assets/bug_bear_boss/left_1.png"
+      ],
+      "right": [
+        "enemy_assets/bug_bear_boss/right_0.png",
+        "enemy_assets/bug_bear_boss/right_1.png"
+      ]
+    }
+  },
+  "troll_boss": {
+    "type": "boss",
+    "hp": 1500,
+    "speed": 60,
+    "dmg": 20,
+    "exp": 50,
+    "animation_speed": 0.25,
+    "animations": {
+      "up": [
+        "enemy_assets/troll_boss/up_0.png",
+        "enemy_assets/troll_boss/up_1.png"
+      ],
+      "down": [
+        "enemy_assets/troll_boss/down_0.png",
+        "enemy_assets/troll_boss/down_1.png"
+      ],
+      "left": [
+        "enemy_assets/troll_boss/left_0.png",
+        "enemy_assets/troll_boss/left_1.png"
+      ],
+      "right": [
+        "enemy_assets/troll_boss/right_0.png",
+        "enemy_assets/troll_boss/right_1.png"
+      ]
+    }
+  }
+}

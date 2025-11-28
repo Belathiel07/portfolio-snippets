@@ -1,0 +1,101 @@
+{% extends "base.html" %}
+
+{% block head %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/question_editor.css') }}">
+    <style>
+        .translation-spacing-container {
+            margin-top: 3rem; /* Adds space above the translation blocks */
+        }
+        .translation-block {
+            padding: 1.5rem;
+            border: 1px solid #e5e7eb;
+            border-radius: 0.5rem;
+        }
+        .translation-block + .translation-block {
+            margin-top: 0.2rem; /* Adds space between the translation blocks */
+        }
+        /* small helper for inline ajax messages */
+        .ajax-msg { display:block; margin-top:0.5rem; font-size:0.9rem; }
+        .ajax-msg.success { color: #166534; } /* green-700 */
+        .ajax-msg.error { color: #991b1b; } /* red-700 */
+        /* Done button placement */
+        .original-controls { display:flex; justify-content:flex-end; gap:0.5rem; margin-bottom:0.5rem; }
+    </style>
+{% endblock %}
+
+{% block content %}
+<div class="edit-test-container">
+    <h1 class="text-3xl font-bold mb-6 text-center">{{ _('Localize Question') }}</h1>
+
+    <div id="flash-messages" class="mb-4">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                <div class="space-y-2">
+                {% for category, message in messages %}
+                    <div class="p-3 rounded-md {% if category == 'success' %}bg-green-100 text-green-700{% else %}bg-red-100 text-red-700{% endif %}">
+                        {{ _(message) }}
+                    </div>
+                {% endfor %}
+                </div>
+            {% endif %}
+        {% endwith %}
+    </div>
+
+    {% if question %}
+        <div class="translation-block mb-8">
+            <div class="original-controls">
+                {# Done button uses prev_url passed by route. Fallback handled in JS. #}
+                <button type="button" class="btn-primary done-button"
+                        data-prev-url="{{ prev_url | default(url_for('admin_tools.localize_question', question_id=question.id, original_lang=master_language_code)) }}">
+                    {{ _('Done') }}
+                </button>
+            </div>
+
+            <div class="detail-label">{{ _('Original Question') }} ({{ master_language_name }})</div>
+            <div class="text-content-wrapper">
+                <p class="question-text display-value">{{ master_content.text }}</p>
+            </div>
+        </div>
+    {% endif %}
+
+    <div class="translation-spacing-container">
+        {# languages is expected as {'en':'English','hu':'Magyar'} #}
+        {% for lang_code, lang_name in languages.items() %}
+            <div class="translation-block">
+                <div class="detail-label">{{ _('%(lang_name)s Translation', lang_name=lang_name) }}</div>
+
+                {% set current_translation = questions_by_lang.get(lang_code) if questions_by_lang is mapping else None %}
+
+                {% if question and lang_code == master_language_code %}
+                    <div class="mt-2">
+                        <textarea rows="8" class="question-field edit-textarea" disabled>{{ master_content.text }}</textarea>
+                        <div class="mt-2 text-right text-sm text-gray-600">
+                            {{ _('This is the original text (%(lang)s). To change it, edit the original question.', lang=lang_name) }}
+                        </div>
+                    </div>
+                {% else %}
+                    <div class="mt-2">
+                        <form class="translation-form" method="post"
+                              action="{{ url_for('admin_tools.localize_question', question_id=question.id, original_lang=master_language_code) }}">
+                            <input type="hidden" name="original_language" value="{{ master_language_code if master_language_code else (question.language if question else '') }}">
+                            <input type="hidden" name="translated_language" value="{{ lang_code }}">
+                            <input type="hidden" name="test_name" value="{{ question.test if question else '' }}">
+
+                            <textarea name="translated_text" rows="8" class="question-field edit-textarea">{{ current_translation.text if current_translation else '' }}</textarea>
+
+                            <div class="mt-4 text-right">
+                                <button type="submit" class="btn-primary">{{ _('Save') }}</button>
+                            </div>
+
+                            <div class="ajax-msg-container"></div>
+                        </form>
+                    </div>
+                {% endif %}
+            </div>
+        {% endfor %}
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/localize_question.js') }}"></script>
+{% endblock %}

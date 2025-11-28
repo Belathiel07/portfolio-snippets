@@ -1,0 +1,240 @@
+{
+  "stage": {
+    "slime_field": {
+      "name": "Slime Field",
+      "background": "slime_field/background",
+      "icon": "stage_assets/slime_field/slime_field.png",
+      "world_width": 20000.0,
+      "world_height": 20000.0,
+      "num_obstacles": 200,
+      "min_obstacle_separation": 200,
+      "obstacles": [
+        "assets/stage_assets/slime_field/obstacles/bush_0.png",
+        "assets/stage_assets/slime_field/obstacles/fern_0.png",
+        "assets/stage_assets/slime_field/obstacles/fern_1.png",
+        "assets/stage_assets/slime_field/obstacles/rock_0.png",
+        "assets/stage_assets/slime_field/obstacles/rock_1.png",
+        "assets/stage_assets/slime_field/obstacles/willow_0.png"
+      ],
+      "enemies": [
+        "slime_boss",
+        "slime_1",
+        "slime_2",
+        "slime_3",
+        "plant_1",
+        "plant_2",
+        "plant_3",
+        "goblin",
+        "orc_1",
+        "orc_2",
+        "bat"
+      ],
+      "stage_end_time": 301,
+      "music": "slime_field_theme",
+      "spawn_schedule": [
+        {
+          "time": 1,
+          "count": 20,
+          "enemies": {
+            "slime_1": 1.0
+          }
+        },
+        {
+          "time": 30,
+          "count": 50,
+          "enemies": {
+            "slime_1": 0.9,
+            "slime_2": 0.1
+          }
+        },
+        {
+          "time": 60,
+          "count": 100,
+          "enemies": {
+            "slime_1": 0.8,
+            "slime_3": 0.2
+          }
+        },
+        {
+          "time": 90,
+          "count": 75,
+          "enemies": {
+            "slime_1": 0.7,
+            "slime_2": 0.2,
+            "plant_2": 0.1
+          }
+        },
+        {
+          "time": 120,
+          "count": 50,
+          "enemies": {
+            "slime_2": 0.5,
+            "plant_2": 0.5
+          }
+        },
+        {
+          "time": 150,
+          "count": 150,
+          "enemies": {
+            "plant_1": 0.7,
+            "plant_2": 0.1,
+            "plant_3": 0.2
+          }
+        },
+        {
+          "time": 180,
+          "count": 150,
+          "enemies": {
+            "plant_1": 0.6,
+            "plant_3": 0.2,
+            "slime_3": 0.2
+          }
+        },
+        {
+          "time": 210,
+          "count": 100,
+          "enemies": {
+            "goblin": 0.6,
+            "plant_3": 0.2,
+            "slime_3": 0.2
+          }
+        },
+        {
+          "time": 240,
+          "count": 75,
+          "enemies": {
+            "goblin": 0.4,
+            "orc_1": 0.5,
+            "orc_2": 0.1
+          }
+        },
+        {
+          "time": 270,
+          "count": 50,
+          "enemies": {
+            "orc_1": 0.6,
+            "orc_2": 0.4
+          }
+        },
+        {
+          "time": 300,
+          "boss": "slime_boss"
+        },
+        {
+          "time": 300,
+          "count": 50,
+          "enemies": {
+            "orc_2": 1.0
+          }
+        }
+      ]
+    },
+    "desecrated_forest": {
+      "name": "Desecrated Forest",
+      "background": "desecrated_forest/background",
+      "icon": "stage_assets/desecrated_forest/desecrated_forest.png",
+      "world_width": 20000.0,
+      "world_height": 20000.0,
+      "num_obstacles": 2000,
+      "min_obstacle_separation": 200,
+      "obstacles": [
+        "assets/stage_assets/desecrated_forest/obstacles/bush_0.png",
+        "assets/stage_assets/desecrated_forest/obstacles/bush_1.png",
+        "assets/stage_assets/desecrated_forest/obstacles/curved_tree_0.png",
+        "assets/stage_assets/desecrated_forest/obstacles/curved_tree_1.png",
+        "assets/stage_assets/desecrated_forest/obstacles/light_balls_tree_0.png",
+        "assets/stage_assets/desecrated_forest/obstacles/living_gazebo_0.png",
+        "assets/stage_assets/desecrated_forest/obstacles/living_gazebo_1.png",
+        "assets/stage_assets/desecrated_forest/obstacles/luminous_tree_0.png",
+        "assets/stage_assets/desecrated_forest/obstacles/mushroom_0.png",
+        "assets/stage_assets/desecrated_forest/obstacles/mushroom_1.png",
+        "assets/stage_assets/desecrated_forest/obstacles/mushroom_2.png",
+        "assets/stage_assets/desecrated_forest/obstacles/swirling_tree_0.png",
+        "assets/stage_assets/desecrated_forest/obstacles/tree_idol_deer_0.png",
+        "assets/stage_assets/desecrated_forest/obstacles/tree_idol_wolf_0.png",
+        "assets/stage_assets/desecrated_forest/obstacles/white_tree_0.png"
+      ],
+      "enemies": [
+        "troll_boss",
+        "plant_1",
+        "plant_2",
+        "plant_3"
+      ],
+      "stage_end_time": 301,
+      "music": "desecrated_forest_theme",
+      "spawn_schedule": [
+        {
+          "time": 1,
+          "count": 20,
+          "enemies": {
+            "plant_1": 1.0
+          }
+        },
+        {
+          "time": 15,
+          "boss": "troll_boss"
+        },
+        {
+          "time": 30,
+          "count": 50,
+          "enemies": {
+            "plant_1": 0.9,
+            "plant_2": 0.1
+          }
+        }
+      ]
+    },
+    "orc_caves": {
+      "name": "Orc Caves",
+      "background": "orc_caves/background",
+      "icon": "stage_assets/orc_caves/orc_caves.png",
+      "world_width": 20000.0,
+      "world_height": 20000.0,
+      "num_obstacles": 2000,
+      "min_obstacle_separation": 200,
+      "obstacles": [
+        "assets/stage_assets/orc_caves/obstacles/black_crystal_0.png",
+        "assets/stage_assets/orc_caves/obstacles/blue_crystal_0.png",
+        "assets/stage_assets/orc_caves/obstacles/red_crystal_0.png",
+        "assets/stage_assets/orc_caves/obstacles/rock0_0.png",
+        "assets/stage_assets/orc_caves/obstacles/rock0_1.png",
+        "assets/stage_assets/orc_caves/obstacles/rock0_2.png",
+        "assets/stage_assets/orc_caves/obstacles/rock1_0.png",
+        "assets/stage_assets/orc_caves/obstacles/rock1_1.png",
+        "assets/stage_assets/orc_caves/obstacles/rock2_0.png",
+        "assets/stage_assets/orc_caves/obstacles/rock2_1.png",
+        "assets/stage_assets/orc_caves/obstacles/skulls_0.png",
+        "assets/stage_assets/orc_caves/obstacles/yellow_crystal_0.png"
+      ],
+      "enemies": [
+        "bug_bear_boss",
+        "goblin",
+        "orc_1",
+        "orc_2"
+      ],
+      "stage_end_time": 301,
+      "music": "orc_caves_theme",
+      "spawn_schedule": [
+        {
+          "time": 1,
+          "count": 20,
+          "enemies": {
+            "goblin": 1.0
+          }
+        },
+        {
+          "time": 15,
+          "boss": "bug_bear_boss"
+        },
+        {
+          "time": 30,
+          "count": 50,
+          "enemies": {
+            "goblin": 0.9,
+            "orc_1": 0.1
+          }
+        }
+      ]
+    }
+  }
+}

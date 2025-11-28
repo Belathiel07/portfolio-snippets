@@ -1,0 +1,52 @@
+{
+  "exp_progression_stages": [
+    {
+      "id": "early_game_ramp",
+      "start_level": 1,
+      "end_level": 20,
+      "type": "linear_increase",
+      "initial_incremental_exp": 5,
+      "exp_per_level_increase": 5
+    },
+    {
+      "id": "mid_game_plateau_1",
+      "start_level": 21,
+      "end_level": 50,
+      "type": "linear_increase",
+      "initial_incremental_exp": null,
+      "exp_per_level_increase": 0
+    },
+    {
+      "id": "mid_game_ramp_2",
+      "start_level": 51,
+      "end_level": 60,
+      "type": "linear_increase",
+      "initial_incremental_exp": 110,
+      "exp_per_level_increase": 10
+    },
+    {
+      "id": "late_game_plateau_2",
+      "start_level": 61,
+      "end_level": 90,
+      "type": "linear_increase",
+      "initial_incremental_exp": null,
+      "exp_per_level_increase": 0
+    },
+    {
+      "id": "late_game_ramp_3",
+      "start_level": 91,
+      "end_level": 100,
+      "type": "linear_increase",
+      "initial_incremental_exp": 210,
+      "exp_per_level_increase": 10
+    },
+    {
+      "id": "infinity_plateau",
+      "start_level": 101,
+      "end_level": 1000,
+      "type": "linear_increase",
+      "initial_incremental_exp": null,
+      "exp_per_level_increase": 0
+    }
+  ]
+}
